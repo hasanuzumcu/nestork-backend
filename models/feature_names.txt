@@ -1,0 +1,14 @@
+net_m2
+rooms
+bathrooms
+building_age
+floor
+total_floors
+has_balcony
+has_parking
+has_elevator
+in_site
+location_base_price_per_m2
+floor_ratio
+is_ground_floor
+is_top_floor
