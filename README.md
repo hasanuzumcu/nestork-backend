@@ -82,9 +82,10 @@ docker run -p 8000:8000 nestork-backend
 API ayağa kalktığında interaktif Swagger arayüzüne `http://127.0.0.1:8000/docs` adresinden ulaşılabilir.
 
 ## API Kullanımı
-
+![Swagger API Arayüzü](screenshots/swagger.png)
 - `GET /` — Sağlık kontrolü (`{"message": "EmlakAI API çalışıyor"}`)
 - `POST /predict` — Konut bilgilerini alır, tahmini piyasa değerini (`predicted_price`) ve SHAP tabanlı özellik etkilerini (`explanation`) döndürür.
+  
 
 ### Örnek İstek
 
