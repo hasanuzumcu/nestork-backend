@@ -2,3 +2,5 @@
 * text=auto
 
 *.ipynb linguist-documentation
+*.ipynb linguist-detectable=false
+notebooks/** linguist-vendored
