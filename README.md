@@ -9,6 +9,18 @@
 3. **Model Eğitimi:** Veri %80 eğitim / %20 test olarak ayrılır ve `CatBoostRegressor` (`iterations=300`, `depth=6`, `learning_rate=0.05`, `loss_function=RMSE`) ile eğitilip `models/catboost_model.cbm` olarak kaydedilir.
 4. **Açıklanabilir Yapay Zeka (XAI):** Tahmin anında **SHAP** kullanılarak her özelliğin tahmini piyasa değerine pozitif (+) veya negatif (-) katkısı TL cinsinden hesaplanır ve JSON çıktısına eklenir.
 
+## Model Performansı
+
+15.000 örneklik sentetik veri setinin `%20` test ayrımı (3.000 örnek, `seed=42`) üzerinde elde edilen sonuçlar:
+
+| Metrik | Değer |
+| :--- | :--- |
+| **MAE** | 192.701 TL |
+| **RMSE** | 354.822 TL |
+| **R²** | 0,9759 |
+
+*(Not: Bu metrikler gerçek ilan verisi yerine TCMB konut fiyat endeksi ve bölgesel piyasa referanslarıyla kalibre edilmiş sentetik veri seti üzerindeki model doğrulamasını yansıtır.)*
+
 ## Kullanılan Teknolojiler
 
 - **Dil:** Python 3
